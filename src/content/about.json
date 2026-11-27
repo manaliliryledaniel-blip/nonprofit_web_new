@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "eyebrow": "STUDENT PROFILE",
+    "heading": "Hi, I’m",
+    "emphasis": "Ryle Daniel F. Manalili",
+    "tagline": [
+      "Information Technology student",
+      "Builder of practical digital solutions."
+    ],
+    "introduction": "I’m currently pursuing a Bachelor of Science in Information Technology (BSIT), with a strong focus on web development, software engineering, and creating technology that solves real-world problems.",
+    "image": {
+      "src": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85",
+      "alt": "A student working with a laptop and projects in a collaborative environment"
+    }
+  },
+  "highlights": [
+    {
+      "title": "Academic Journey",
+      "label": "BSIT",
+      "description": "I am currently pursuing a Bachelor of Science in Information Technology, where I continue building a strong foundation in problem-solving, systems thinking, and software development."
+    },
+    {
+      "title": "Technical Focus",
+      "label": "Web & Software",
+      "description": "My work focuses on web development, software engineering, and creating efficient, user-friendly solutions that respond to real needs and modern digital challenges."
+    },
+    {
+      "title": "Career Goals",
+      "label": "Future Path",
+      "description": "I aim to grow as a developer who builds meaningful technology, contributes to impactful projects, and continues learning in both engineering and design."
+    }
+  ]
+}
